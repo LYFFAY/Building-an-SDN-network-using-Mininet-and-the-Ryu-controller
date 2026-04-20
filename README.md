@@ -1,0 +1,2 @@
+# Building-an-SDN-network-using-Mininet-and-the-Ryu-controller
+This project builds an SDN network with Mininet and Ryu controller (OpenFlow 1.3), realizing traffic forwarding from client to target server and transparent redirection to backup server by modifying IP/MAC headers. Tests verify its feasibility for load balancing and disaster recovery, with slightly higher redirection latency than direct forwarding.
